@@ -1,0 +1,222 @@
+.game-container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.game-selector {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.game-btn {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.game-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.game-btn.active {
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.game-board {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.game-area {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.board-wrapper {
+  position: relative;
+}
+
+.game-canvas {
+  border: 2px solid #333;
+  border-radius: 5px;
+  background: #000;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 200px;
+}
+
+.control-group {
+  background: rgba(0, 0, 0, 0.05);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.control-group h3 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 1rem;
+}
+
+.level-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.level-btn {
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.level-btn:hover {
+  background: #f0f0f0;
+}
+
+.level-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.game-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.control-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.start-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.start-btn:hover {
+  background: #45a049;
+}
+
+.pause-btn {
+  background: #ff9800;
+  color: white;
+}
+
+.pause-btn:hover {
+  background: #e68900;
+}
+
+.reset-btn {
+  background: #f44336;
+  color: white;
+}
+
+.reset-btn:hover {
+  background: #da190b;
+}
+
+.score-display {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.instructions {
+  background: rgba(0, 0, 0, 0.05);
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.instructions h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.instructions p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.game-over-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 5px;
+  z-index: 10;
+}
+
+.game-over-overlay h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.game-over-overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.game-over-overlay button {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.game-over-overlay button:hover {
+  background: #45a049;
+  transform: translateY(-2px);
+}
